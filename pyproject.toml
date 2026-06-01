@@ -1,0 +1,6 @@
+[project]
+name = "sql-course"
+version = "0.1.0"
+description = "SQL & Database Design for senior data engineers"
+requires-python = ">=3.11"
+dependencies = []
